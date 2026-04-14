@@ -1,0 +1,39 @@
+.about__grid {
+  grid-template-columns: 1fr 1.5fr;
+}
+
+.about__content p {
+  margin-bottom: 1.2rem;
+  color: var(--muted);
+}
+
+.about__content .section__heading {
+  margin-bottom: 1.25rem;
+}
+
+.badge {
+  color: var(--dark);
+}
+
+.badge__icon {
+  color: var(--gold);
+}
+
+/* ─── Responsive ───────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about__image-wrap {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .about__badges {
+    grid-template-columns: 1fr;
+  }
+}

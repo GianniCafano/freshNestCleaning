@@ -1,0 +1,42 @@
+.services__grid {
+  background: rgba(111, 163, 140, 0.15);
+  border: 1px solid rgba(111, 163, 140, 0.15);
+}
+
+.service-card {
+  background: var(--dark);
+  transition: background 0.25s;
+}
+
+.service-card:hover {
+  background: #3a6b69;
+}
+
+.service-card__number {
+  font-family: var(--font-display);
+}
+
+.service-card__title {
+  font-family: var(--font-display);
+  color: var(--cream);
+}
+
+.service-card__desc {
+  color: #7aada0;
+}
+
+.service-card__link {
+  color: var(--gold);
+  transition: color 0.2s;
+}
+
+.service-card__link:hover {
+  color: var(--gold-light);
+}
+
+/* ─── Responsive ───────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+}

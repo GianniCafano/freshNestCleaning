@@ -1,0 +1,84 @@
+/* ─── Section utilities ────────────────────────────────────────────── */
+.section--dark {
+  background-color: var(--dark);
+  color: var(--cream);
+}
+
+.section__inner {
+  max-width: var(--max-width);
+}
+
+.section__label {
+  font-family: var(--font-body);
+  color: var(--gold);
+}
+
+.section__label--light {
+  color: var(--gold-light);
+}
+
+.section__heading {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+.section__heading--light {
+  color: var(--cream);
+}
+
+.section__subheading {
+  color: var(--muted);
+}
+
+.section--dark .section__subheading {
+  color: #7aada0;
+}
+
+/* ─── Buttons ──────────────────────────────────────────────────────── */
+.btn {
+  font-family: var(--font-body);
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn--primary {
+  background: var(--gold);
+  color: var(--dark);
+  border-color: var(--gold);
+}
+
+.btn--primary:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--dark);
+  border-color: var(--dark);
+}
+
+.btn--outline:hover {
+  background: var(--dark);
+  color: var(--cream);
+}
+
+.section--dark .btn--outline,
+.pricing-card--featured .btn--outline {
+  color: var(--cream);
+  border-color: var(--cream);
+}
+
+.section--dark .btn--outline:hover {
+  background: var(--cream);
+  color: var(--dark);
+}
+
+.btn--gold {
+  background: var(--gold);
+  color: var(--dark);
+  border-color: var(--gold);
+}
+
+.btn--gold:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+}

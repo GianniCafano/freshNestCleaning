@@ -1,0 +1,71 @@
+.pricing-card {
+  transition: box-shadow 0.2s;
+}
+
+.pricing-card:hover {
+  box-shadow: 0 8px 40px rgba(47, 93, 91, 0.14);
+}
+
+.pricing-card--featured {
+  background: var(--dark);
+  border-color: var(--gold);
+  color: var(--cream);
+}
+
+.pricing-card__badge {
+  background: var(--gold);
+  color: var(--dark);
+}
+
+.pricing-card__name {
+  font-family: var(--font-display);
+}
+
+.pricing-card__amount {
+  font-family: var(--font-display);
+}
+
+.pricing-card__unit {
+  color: var(--muted);
+}
+
+.pricing-card--featured .pricing-card__unit {
+  color: #7aada0;
+}
+
+.pricing-card__note {
+  color: var(--muted);
+}
+
+.pricing-card--featured .pricing-card__note {
+  color: #7aada0;
+  border-bottom-color: rgba(111, 163, 140, 0.25);
+}
+
+.pricing-card__features li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 0.75rem;
+  top: 0.1em;
+}
+
+.pricing__note {
+  color: var(--muted);
+}
+
+.pricing__note a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ─── Responsive ───────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .pricing__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}

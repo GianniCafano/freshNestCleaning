@@ -1,0 +1,38 @@
+.hero {
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 60%, rgba(111, 163, 140, 0.1) 0%, transparent 70%),
+    var(--cream);
+}
+
+.hero__eyebrow {
+  color: var(--gold);
+}
+
+.hero__heading {
+  font-size: clamp(3.25rem, 8vw, 6.5rem);
+  color: var(--dark);
+}
+
+.hero__accent {
+  color: var(--gold);
+}
+
+.hero__tagline {
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  color: var(--muted);
+}
+
+.hero__scroll span {
+  display: block;
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: scrollLine 1.8s ease-in-out infinite;
+}
+
+@keyframes scrollLine {
+  0%   { transform: scaleY(0); transform-origin: top; }
+  50%  { transform: scaleY(1); transform-origin: top; }
+  51%  { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}

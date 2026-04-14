@@ -1,0 +1,21 @@
+.footer__inner {
+  max-width: var(--max-width);
+}
+
+.footer__logo {
+  font-family: var(--font-display);
+  color: var(--cream);
+}
+
+.footer__logo em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.footer__serving {
+  color: #5a8a82;
+}
+
+.footer__copy {
+  color: #3f6b66;
+}
