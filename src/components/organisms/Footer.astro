@@ -1,11 +1,12 @@
 ---
 import '../../styles/footer.css';
+import { Image } from 'astro:assets';
 ---
 
 <footer class="footer py-12 px-6 text-center bg-white border-t border-[rgba(111,163,140,0.2)]">
   <div class="footer__inner mx-auto flex flex-col gap-2">
     <p class="footer__logo text-[1.375rem] mb-1">
-      <img src="/freshnest-header.png" alt="FreshNest Logo" class="h-24 mx-auto" />
+      <Image src="/freshnest-header.png" alt="FreshNest Logo" width={100} height={96} class="h-24 mx-auto" />
     </p>
     <p class="footer__serving text-[0.8125rem] tracking-[0.04em]">Serving London, Surrey, Berkshire &amp; the Home Counties</p>
     <p class="footer__copy text-xs">

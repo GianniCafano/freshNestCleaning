@@ -1,11 +1,12 @@
 ---
 import '../../styles/nav.css';
+import { Image } from 'astro:assets';
 ---
 
 <header class="nav fixed top-0 left-0 right-0 z-[100] bg-white border-b border-[var(--border)]">
   <div class="nav__inner mx-auto px-6 py-3 flex items-center justify-between">
     <a href="#hero" class="nav__logo text-2xl font-normal tracking-[0.04em]">
-      <img src="/freshnest-header.png" alt="FreshNest Logo" class="h-24" />
+      <Image src="/freshnest-header.png" alt="FreshNest Logo" width={100} height={96} class="h-24" />
     </a>
     <button class="nav__hamburger hidden flex-col cursor-pointer p-1 gap-[5px] bg-transparent border-none" id="hamburger" aria-label="Open menu" aria-expanded="false">
       <span class="block w-6 h-[1.5px]"></span>
