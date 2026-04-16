@@ -1,0 +1,41 @@
+---
+import '../../styles/nav.css';
+---
+
+<header class="nav fixed top-0 left-0 right-0 z-[100] bg-white border-b border-[var(--border)]">
+  <div class="nav__inner mx-auto px-6 py-3 flex items-center justify-between">
+    <a href="#hero" class="nav__logo text-2xl font-normal tracking-[0.04em]">
+      <img src="/freshnest-header.png" alt="FreshNest Logo" class="h-24" />
+    </a>
+    <button class="nav__hamburger hidden flex-col cursor-pointer p-1 gap-[5px] bg-transparent border-none" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span class="block w-6 h-[1.5px]"></span>
+      <span class="block w-6 h-[1.5px]"></span>
+      <span class="block w-6 h-[1.5px]"></span>
+    </button>
+    <nav class="nav__links flex items-center gap-10" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact" class="nav__cta py-[0.55rem] px-[1.4rem] rounded-sm">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const hamburger = document.getElementById('hamburger')!;
+  const navLinks = document.getElementById('nav-links')!;
+
+  hamburger.addEventListener('click', () => {
+    const isOpen = hamburger.classList.toggle('is-open');
+    navLinks.classList.toggle('is-open', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('is-open');
+      navLinks.classList.remove('is-open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>

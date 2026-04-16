@@ -1,19 +1,15 @@
 .pricing-card {
-  transition: box-shadow 0.2s;
-}
-
-.pricing-card:hover {
   box-shadow: 0 8px 40px rgba(47, 93, 91, 0.14);
 }
 
 .pricing-card--featured {
   background: var(--dark);
-  border-color: var(--gold);
-  color: var(--cream);
+  border-color: var(--accent);
+  color: var(--light);
 }
 
 .pricing-card__badge {
-  background: var(--gold);
+  background: var(--accent);
   color: var(--dark);
 }
 
@@ -43,10 +39,10 @@
 }
 
 .pricing-card__features li::before {
-  content: '—';
+  content: "—";
   position: absolute;
   left: 0;
-  color: var(--gold);
+  color: var(--accent);
   font-size: 0.75rem;
   top: 0.1em;
 }
@@ -56,7 +52,7 @@
 }
 
 .pricing__note a {
-  color: var(--gold);
+  color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;
 }

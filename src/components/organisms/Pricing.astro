@@ -1,0 +1,67 @@
+---
+import '../../styles/pricing.css';
+import Button from '../atoms/Button.astro';
+---
+
+<section class="pricing py-16 px-5 sm:py-20 sm:px-6" id="pricing">
+  <div class="section__inner mx-auto">
+    <div class="text-center max-w-[600px] mx-auto mb-14">
+      <p class="section__label text-xs font-medium tracking-[0.18em] uppercase mb-3">Transparent Pricing</p>
+      <h2 class="section__heading mb-4">Simple, Honest Rates</h2>
+      <p class="section__subheading text-base">
+        No hidden fees. No surprises. Just exceptional cleaning at a fair price.
+      </p>
+    </div>
+    <div class="pricing__grid grid grid-cols-3 gap-6 items-start">
+      <article class="pricing-card relative py-10 px-8 rounded-sm border border-[var(--border)]">
+        <p class="pricing-card__name text-[1.375rem] mb-5">Regular Clean</p>
+        <div class="flex items-baseline gap-1 mb-2">
+          <span class="pricing-card__amount text-[2.5rem] font-light">£20</span>
+          <span class="pricing-card__unit text-[0.9rem]">/ hr</span>
+        </div>
+        <p class="pricing-card__note text-[0.8125rem] mb-7 pb-7 border-b border-[var(--border)]">Minimum 2 hours per visit</p>
+        <ul class="list-none mb-8 flex flex-col gap-[0.625rem]">
+          <li class="text-[0.9375rem] pl-5 relative">Dusting &amp; vacuuming</li>
+          <li class="text-[0.9375rem] pl-5 relative">Kitchen &amp; bathroom clean</li>
+          <li class="text-[0.9375rem] pl-5 relative">Mopping &amp; tidying</li>
+          <li class="text-[0.9375rem] pl-5 relative">Weekly or fortnightly</li>
+        </ul>
+        <Button href="#contact" variant="outline" class="pricing-card__btn w-full text-center">Get Started</Button>
+      </article>
+
+      <article class="pricing-card pricing-card--featured relative py-10 px-8 rounded-sm border border-[var(--border)]">
+        <p class="pricing-card__badge absolute -top-3 left-1/2 -translate-x-1/2 text-[0.7rem] font-medium tracking-[0.12em] uppercase py-[0.3rem] px-[0.9rem] rounded-[1px] whitespace-nowrap">Most Popular</p>
+        <p class="pricing-card__name text-[1.375rem] mb-5">Deep Clean</p>
+        <div class="flex items-baseline gap-1 mb-2">
+          <span class="pricing-card__amount text-[2.5rem] font-light">from £180</span>
+        </div>
+        <p class="pricing-card__note text-[0.8125rem] mb-7 pb-7 border-b border-[var(--border)]">Price varies by property size</p>
+        <ul class="list-none mb-8 flex flex-col gap-[0.625rem]">
+          <li class="text-[0.9375rem] pl-5 relative">Everything in Regular</li>
+          <li class="text-[0.9375rem] pl-5 relative">Inside appliances</li>
+          <li class="text-[0.9375rem] pl-5 relative">Skirting boards &amp; cornices</li>
+          <li class="text-[0.9375rem] pl-5 relative">Windows (interior)</li>
+        </ul>
+        <Button href="#contact" variant="accent" class="pricing-card__btn w-full text-center">Book a Deep Clean</Button>
+      </article>
+
+      <article class="pricing-card relative py-10 px-8 rounded-sm border border-[var(--border)]">
+        <p class="pricing-card__name text-[1.375rem] mb-5">End of Tenancy</p>
+        <div class="flex items-baseline gap-1 mb-2">
+          <span class="pricing-card__amount text-[2.5rem] font-light">from £220</span>
+        </div>
+        <p class="pricing-card__note text-[0.8125rem] mb-7 pb-7 border-b border-[var(--border)]">Certificate of completion available</p>
+        <ul class="list-none mb-8 flex flex-col gap-[0.625rem]">
+          <li class="text-[0.9375rem] pl-5 relative">Full property clean</li>
+          <li class="text-[0.9375rem] pl-5 relative">Meets agent standards</li>
+          <li class="text-[0.9375rem] pl-5 relative">Deposit protection focus</li>
+          <li class="text-[0.9375rem] pl-5 relative">Same-day availability</li>
+        </ul>
+        <Button href="#contact" variant="outline" class="pricing-card__btn w-full text-center">Get Started</Button>
+      </article>
+    </div>
+    <p class="pricing__note text-center text-sm mt-10">
+      All prices include equipment &amp; eco-friendly products where requested. For post-build cleans, please <a href="#contact">contact us</a> for a bespoke quote.
+    </p>
+  </div>
+</section>

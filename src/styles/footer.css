@@ -4,11 +4,11 @@
 
 .footer__logo {
   font-family: var(--font-display);
-  color: var(--cream);
+  color: var(--light);
 }
 
 .footer__logo em {
-  color: var(--gold);
+  color: var(--accent);
   font-style: italic;
 }
 

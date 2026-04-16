@@ -1,0 +1,29 @@
+---
+export interface Props {
+  variant?: 'primary' | 'outline' | 'accent';
+  href?: string;
+  type?: 'button' | 'submit' | 'reset';
+  class?: string;
+}
+
+const {
+  variant = 'primary',
+  href,
+  type = 'button',
+  class: className = '',
+} = Astro.props;
+
+const classes = [
+  'btn',
+  `btn--${variant}`,
+  'inline-block text-sm font-medium tracking-[0.08em] uppercase',
+  'py-3.5 px-9 rounded-sm cursor-pointer',
+  'border border-transparent no-underline hover:-translate-y-px',
+  className,
+].filter(Boolean).join(' ');
+---
+
+{href
+  ? <a href={href} class={classes}><slot /></a>
+  : <button type={type} class={classes}><slot /></button>
+}

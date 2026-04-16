@@ -8,10 +8,10 @@
 }
 
 :root {
-  --cream: #F2F2F2;
+  --light: #F2F2F2;
   --dark: #2F5D5B;
-  --gold: #6FA38C;
-  --gold-light: #8FBF9A;
+  --accent: #6FA38C;
+  --accent-light: #8FBF9A;
   --muted: #4E8B6F;
   --border: rgba(111, 163, 140, 0.3);
 
@@ -29,7 +29,7 @@ html {
 
 body {
   font-family: var(--font-body);
-  background-color: var(--cream);
+  background-color: var(--light);
   color: var(--dark);
   line-height: 1.7;
   font-weight: 300;
@@ -53,12 +53,12 @@ a {
 }
 
 ::selection {
-  background: var(--gold);
-  color: var(--cream);
+  background: var(--accent);
+  color: var(--light);
 }
 
 :focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 2px;
 }

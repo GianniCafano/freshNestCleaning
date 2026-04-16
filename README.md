@@ -56,9 +56,9 @@ All colours and typographic variables are defined as CSS custom properties in `s
 |---|---|---|
 | `--dark` | `#2F5D5B` | Primary teal |
 | `--muted` | `#4E8B6F` | Secondary teal |
-| `--gold` | `#6FA38C` | Accent green |
-| `--gold-light` | `#8FBF9A` | Accent hover |
-| `--cream` | `#F2F2F2` | Background / light text |
+| `--accent` | `#6FA38C` | Accent green |
+| `--accent-light` | `#8FBF9A` | Accent hover |
+| `--light` | `#F2F2F2` | Background / light text |
 
 ## Contact
 

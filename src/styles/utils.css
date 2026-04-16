@@ -1,7 +1,7 @@
 /* ─── Section utilities ────────────────────────────────────────────── */
 .section--dark {
   background-color: var(--dark);
-  color: var(--cream);
+  color: var(--light);
 }
 
 .section__inner {
@@ -10,11 +10,11 @@
 
 .section__label {
   font-family: var(--font-body);
-  color: var(--gold);
+  color: var(--accent);
 }
 
 .section__label--light {
-  color: var(--gold-light);
+  color: var(--accent-light);
 }
 
 .section__heading {
@@ -22,7 +22,7 @@
 }
 
 .section__heading--light {
-  color: var(--cream);
+  color: var(--light);
 }
 
 .section__subheading {
@@ -40,14 +40,14 @@
 }
 
 .btn--primary {
-  background: var(--gold);
+  background: var(--accent);
   color: var(--dark);
-  border-color: var(--gold);
+  border-color: var(--accent);
 }
 
 .btn--primary:hover {
-  background: var(--gold-light);
-  border-color: var(--gold-light);
+  background: var(--accent-light);
+  border-color: var(--accent-light);
 }
 
 .btn--outline {
@@ -58,27 +58,27 @@
 
 .btn--outline:hover {
   background: var(--dark);
-  color: var(--cream);
+  color: var(--light);
 }
 
 .section--dark .btn--outline,
 .pricing-card--featured .btn--outline {
-  color: var(--cream);
-  border-color: var(--cream);
+  color: var(--light);
+  border-color: var(--light);
 }
 
 .section--dark .btn--outline:hover {
-  background: var(--cream);
+  background: var(--light);
   color: var(--dark);
 }
 
-.btn--gold {
-  background: var(--gold);
+.btn--accent {
+  background: var(--accent);
   color: var(--dark);
-  border-color: var(--gold);
+  border-color: var(--accent);
 }
 
-.btn--gold:hover {
-  background: var(--gold-light);
-  border-color: var(--gold-light);
+.btn--accent:hover {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
 }

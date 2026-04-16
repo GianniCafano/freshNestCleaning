@@ -1,11 +1,11 @@
 .hero {
   background:
     radial-gradient(ellipse 60% 50% at 50% 60%, rgba(111, 163, 140, 0.1) 0%, transparent 70%),
-    var(--cream);
+    var(--light);
 }
 
 .hero__eyebrow {
-  color: var(--gold);
+  color: var(--accent);
 }
 
 .hero__heading {
@@ -14,7 +14,7 @@
 }
 
 .hero__accent {
-  color: var(--gold);
+  color: var(--accent);
 }
 
 .hero__tagline {
@@ -26,7 +26,7 @@
   display: block;
   width: 1px;
   height: 48px;
-  background: linear-gradient(to bottom, var(--gold), transparent);
+  background: linear-gradient(to bottom, var(--accent), transparent);
   animation: scrollLine 1.8s ease-in-out infinite;
 }
 

@@ -1,0 +1,85 @@
+---
+import '../../styles/contact.css';
+import Button from '../atoms/Button.astro';
+---
+
+<section class="contact section--dark py-16 px-5 sm:py-20 sm:px-6" id="contact">
+  <div class="section__inner contact__grid mx-auto grid gap-20 items-start">
+    <div class="contact__intro">
+      <p class="section__label section__label--light text-xs font-medium tracking-[0.18em] uppercase mb-3">Get in Touch</p>
+      <h2 class="section__heading section__heading--light mb-4">Book Your Clean</h2>
+      <p class="contact__text mb-8 text-base leading-[1.8]">
+        Ready for a home that feels truly cared for? Fill in the form and Maria will be in touch within 24 hours to discuss your requirements and arrange a convenient time.
+      </p>
+      <div class="contact__details text-[0.9rem] flex flex-col gap-2">
+        <p>
+          <strong>Serving:</strong> London, Surrey, Berkshire &amp; surrounding areas
+        </p>
+        <p>
+          <strong>Hours:</strong> Monday – Saturday, 8 am – 7 pm
+        </p>
+      </div>
+    </div>
+
+    <div class="contact__form-wrap">
+      <form
+        name="contact"
+        method="POST"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+        class="contact-form flex flex-col gap-5"
+      >
+        <input type="hidden" name="form-name" value="contact" />
+        <p class="hidden" aria-hidden="true">
+          <label>Don't fill this out: <input name="bot-field" /></label>
+        </p>
+
+        <div class="form-row form-row--half">
+          <div class="form-group flex flex-col gap-2">
+            <label for="name">Full Name <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="Jane Smith" />
+          </div>
+          <div class="form-group flex flex-col gap-2">
+            <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required placeholder="jane@example.com" />
+          </div>
+        </div>
+
+        <div class="form-row form-row--half">
+          <div class="form-group flex flex-col gap-2">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+44 7700 000 000" />
+          </div>
+          <div class="form-group flex flex-col gap-2">
+            <label for="service">Service Required <span class="required" aria-hidden="true">*</span></label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option value="regular-clean">Regular Clean</option>
+              <option value="deep-clean">Deep Clean</option>
+              <option value="end-of-tenancy">End of Tenancy</option>
+              <option value="post-build">Post-Build Clean</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group flex flex-col gap-2">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Tell us a little about your property and any specific requirements…"
+          ></textarea>
+        </div>
+
+        <Button type="submit" variant="primary" class="w-full">Send Enquiry</Button>
+      </form>
+
+      <p class="contact__mailto mt-6 text-sm text-center">
+        Prefer to email directly?
+        <a href="mailto:maria@freshnestclean.co.uk">maria@freshnestclean.co.uk</a>
+      </p>
+    </div>
+  </div>
+</section>

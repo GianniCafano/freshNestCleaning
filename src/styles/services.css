@@ -18,7 +18,7 @@
 
 .service-card__title {
   font-family: var(--font-display);
-  color: var(--cream);
+  color: var(--light);
 }
 
 .service-card__desc {
@@ -26,12 +26,12 @@
 }
 
 .service-card__link {
-  color: var(--gold);
+  color: var(--accent);
   transition: color 0.2s;
 }
 
 .service-card__link:hover {
-  color: var(--gold-light);
+  color: var(--accent-light);
 }
 
 /* ─── Responsive ───────────────────────────────────────────────────── */

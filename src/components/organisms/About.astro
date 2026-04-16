@@ -1,0 +1,48 @@
+---
+import '../../styles/about.css';
+---
+
+<section class="about py-16 px-5 sm:py-20 sm:px-6" id="about">
+  <div class="section__inner about__grid mx-auto grid gap-20 items-center">
+    <div class="about__image-wrap relative">
+      <div class="about__image-placeholder aspect-[4/5] bg-[#d4e6e1] rounded-sm overflow-hidden flex items-center justify-center" aria-label="Photo of Maria">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none" aria-hidden="true">
+          <rect width="200" height="220" fill="#d4e6e1"/>
+          <circle cx="100" cy="80" r="36" fill="#6FA38C" opacity="0.4"/>
+          <ellipse cx="100" cy="180" rx="55" ry="38" fill="#6FA38C" opacity="0.25"/>
+          <text x="100" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#4E8B6F" letter-spacing="1">Photo coming soon</text>
+        </svg>
+      </div>
+      <div class="about__image-accent absolute -bottom-5 -right-5 w-3/5 h-3/5 rounded-sm -z-[1] border border-[var(--border)]"></div>
+    </div>
+
+    <div class="about__content">
+      <p class="section__label text-xs font-medium tracking-[0.18em] uppercase mb-3">About</p>
+      <h2 class="section__heading mb-4">Meet Maria</h2>
+      <p>
+        I founded FreshNest Cleaning with a simple belief: your home deserves the same reverence and precision that goes into crafting something truly beautiful. With over eight years of professional cleaning experience across London and the Home Counties, I have built a reputation for thoroughness, trust, and an Italian-inspired devotion to the art of a pristine home.
+      </p>
+      <p>
+        Every clean is carried out personally or by my small, hand-picked team — people who care as much as I do. Whether it's a weekly refresh or a once-in-a-lifetime deep clean, I treat every property as if it were my own.
+      </p>
+      <div class="about__badges grid grid-cols-2 gap-y-3 gap-x-6 mt-8 pt-8 border-t border-[var(--border)]">
+        <div class="badge flex items-center gap-[0.6rem] text-sm font-normal">
+          <span class="badge__icon text-[0.625rem]" aria-hidden="true">✦</span>
+          <span>Fully Insured</span>
+        </div>
+        <div class="badge flex items-center gap-[0.6rem] text-sm font-normal">
+          <span class="badge__icon text-[0.625rem]" aria-hidden="true">✦</span>
+          <span>DBS Checked</span>
+        </div>
+        <div class="badge flex items-center gap-[0.6rem] text-sm font-normal">
+          <span class="badge__icon text-[0.625rem]" aria-hidden="true">✦</span>
+          <span>5★ Reviews</span>
+        </div>
+        <div class="badge flex items-center gap-[0.6rem] text-sm font-normal">
+          <span class="badge__icon text-[0.625rem]" aria-hidden="true">✦</span>
+          <span>Eco Products Available</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
